@@ -1,0 +1,26 @@
+2025-08-21 20:47:14,013 - INFO - Starting PDF translation: Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final.pdf
+2025-08-21 20:47:14,013 - INFO - Page range: 61 to 70
+2025-08-21 20:47:14,013 - INFO - Extracting text from PDF: Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final.pdf
+2025-08-21 20:47:14,013 - INFO - Pages 61 to 70
+2025-08-21 20:47:14,061 - INFO - PDF has 242 pages total
+2025-08-21 20:47:14,070 - INFO - Extracted text from page 61 (1480 characters)
+2025-08-21 20:47:14,076 - INFO - Extracted text from page 62 (1542 characters)
+2025-08-21 20:47:14,082 - INFO - Extracted text from page 63 (1493 characters)
+2025-08-21 20:47:14,089 - INFO - Extracted text from page 64 (1609 characters)
+2025-08-21 20:47:14,096 - INFO - Extracted text from page 65 (1880 characters)
+2025-08-21 20:47:14,102 - INFO - Extracted text from page 66 (1695 characters)
+2025-08-21 20:47:14,106 - INFO - Extracted text from page 67 (696 characters)
+2025-08-21 20:47:14,112 - INFO - Extracted text from page 68 (1617 characters)
+2025-08-21 20:47:14,117 - INFO - Extracted text from page 69 (706 characters)
+2025-08-21 20:47:14,123 - INFO - Extracted text from page 70 (1468 characters)
+2025-08-21 20:47:14,123 - INFO - Successfully extracted text from 10 pages
+2025-08-21 20:47:14,123 - INFO - Processing page 1/10 (PDF page 61)
+2025-08-21 20:47:14,123 - INFO - Translating page 61 (1479 characters) - Attempt 1
+2025-08-21 20:47:14,123 - INFO - Making API call for page 61
+2025-08-21 20:47:33,893 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-21 20:47:33,910 - INFO - Successfully translated page 61 (1503 characters)
+2025-08-21 20:47:33,911 - INFO - Progress: 10.0% (1/10)
+2025-08-21 20:47:33,911 - INFO - Waiting 11.9 seconds before next request...
+2025-08-21 20:47:45,807 - INFO - Processing page 2/10 (PDF page 62)
+2025-08-21 20:47:45,807 - INFO - Translating page 62 (1542 characters) - Attempt 1
+2025-08-21 20:47:45,807 - INFO - Making API call for page 62

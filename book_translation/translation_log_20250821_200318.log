@@ -1,0 +1,76 @@
+2025-08-21 20:03:18,942 - INFO - Starting PDF translation: Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final.pdf
+2025-08-21 20:03:18,942 - INFO - Page range: 1 to 50
+2025-08-21 20:03:18,942 - INFO - Extracting text from PDF: Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final.pdf
+2025-08-21 20:03:18,942 - INFO - Pages 1 to 50
+2025-08-21 20:03:18,991 - INFO - PDF has 242 pages total
+2025-08-21 20:03:18,996 - INFO - Extracted text from page 1 (30 characters)
+2025-08-21 20:03:18,996 - WARNING - Page 2 appears to be empty or contains only images
+2025-08-21 20:03:19,016 - INFO - Extracted text from page 3 (1456 characters)
+2025-08-21 20:03:19,024 - INFO - Extracted text from page 4 (456 characters)
+2025-08-21 20:03:19,024 - INFO - Extracted text from page 5 (86 characters)
+2025-08-21 20:03:19,029 - INFO - Extracted text from page 6 (734 characters)
+2025-08-21 20:03:19,033 - INFO - Extracted text from page 7 (842 characters)
+2025-08-21 20:03:19,033 - WARNING - Page 8 appears to be empty or contains only images
+2025-08-21 20:03:19,038 - INFO - Extracted text from page 9 (836 characters)
+2025-08-21 20:03:19,043 - INFO - Extracted text from page 10 (934 characters)
+2025-08-21 20:03:19,048 - INFO - Extracted text from page 11 (985 characters)
+2025-08-21 20:03:19,048 - WARNING - Page 12 appears to be empty or contains only images
+2025-08-21 20:03:19,053 - INFO - Extracted text from page 13 (1010 characters)
+2025-08-21 20:03:19,059 - INFO - Extracted text from page 14 (1471 characters)
+2025-08-21 20:03:19,063 - INFO - Extracted text from page 15 (831 characters)
+2025-08-21 20:03:19,063 - WARNING - Page 16 appears to be empty or contains only images
+2025-08-21 20:03:19,068 - INFO - Extracted text from page 17 (1096 characters)
+2025-08-21 20:03:19,074 - INFO - Extracted text from page 18 (1498 characters)
+2025-08-21 20:03:19,078 - INFO - Extracted text from page 19 (1087 characters)
+2025-08-21 20:03:19,079 - WARNING - Page 20 appears to be empty or contains only images
+2025-08-21 20:03:19,083 - INFO - Extracted text from page 21 (844 characters)
+2025-08-21 20:03:19,083 - WARNING - Page 22 appears to be empty or contains only images
+2025-08-21 20:03:19,084 - INFO - Extracted text from page 23 (85 characters)
+2025-08-21 20:03:19,090 - INFO - Extracted text from page 24 (1552 characters)
+2025-08-21 20:03:19,095 - INFO - Extracted text from page 25 (1422 characters)
+2025-08-21 20:03:19,096 - INFO - Extracted text from page 26 (100 characters)
+2025-08-21 20:03:19,097 - INFO - Extracted text from page 27 (52 characters)
+2025-08-21 20:03:19,097 - WARNING - Page 28 appears to be empty or contains only images
+2025-08-21 20:03:19,098 - INFO - Extracted text from page 29 (96 characters)
+2025-08-21 20:03:19,105 - INFO - Extracted text from page 30 (1691 characters)
+2025-08-21 20:03:19,107 - INFO - Extracted text from page 31 (677 characters)
+2025-08-21 20:03:19,109 - INFO - Extracted text from page 32 (595 characters)
+2025-08-21 20:03:19,111 - INFO - Extracted text from page 33 (614 characters)
+2025-08-21 20:03:19,113 - INFO - Extracted text from page 34 (713 characters)
+2025-08-21 20:03:19,115 - INFO - Extracted text from page 35 (682 characters)
+2025-08-21 20:03:19,117 - INFO - Extracted text from page 36 (697 characters)
+2025-08-21 20:03:19,121 - INFO - Extracted text from page 37 (792 characters)
+2025-08-21 20:03:19,127 - INFO - Extracted text from page 38 (1502 characters)
+2025-08-21 20:03:19,133 - INFO - Extracted text from page 39 (1548 characters)
+2025-08-21 20:03:19,139 - INFO - Extracted text from page 40 (953 characters)
+2025-08-21 20:03:19,144 - INFO - Extracted text from page 41 (1157 characters)
+2025-08-21 20:03:19,150 - INFO - Extracted text from page 42 (1628 characters)
+2025-08-21 20:03:19,156 - INFO - Extracted text from page 43 (1749 characters)
+2025-08-21 20:03:19,162 - INFO - Extracted text from page 44 (1430 characters)
+2025-08-21 20:03:19,169 - INFO - Extracted text from page 45 (1618 characters)
+2025-08-21 20:03:19,173 - INFO - Extracted text from page 46 (623 characters)
+2025-08-21 20:03:19,179 - INFO - Extracted text from page 47 (1609 characters)
+2025-08-21 20:03:19,185 - INFO - Extracted text from page 48 (1408 characters)
+2025-08-21 20:03:19,190 - INFO - Extracted text from page 49 (1396 characters)
+2025-08-21 20:03:19,194 - INFO - Extracted text from page 50 (725 characters)
+2025-08-21 20:03:19,194 - INFO - Successfully extracted text from 43 pages
+2025-08-21 20:03:19,194 - INFO - Processing page 1/43 (PDF page 1)
+2025-08-21 20:03:19,194 - INFO - Translating page 1 (30 characters)
+2025-08-21 20:03:22,219 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:03:22,220 - INFO - Retrying request to /v1/messages in 0.404787 seconds
+2025-08-21 20:03:33,901 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:03:33,902 - INFO - Retrying request to /v1/messages in 0.846951 seconds
+2025-08-21 20:03:35,633 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:03:35,635 - ERROR - Error translating page 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': None}
+2025-08-21 20:03:35,635 - INFO - Progress: 2.3% (1/43)
+2025-08-21 20:03:36,641 - INFO - Processing page 2/43 (PDF page 3)
+2025-08-21 20:03:36,642 - INFO - Translating page 3 (1456 characters)
+2025-08-21 20:04:01,847 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:04:01,849 - INFO - Retrying request to /v1/messages in 0.454978 seconds
+2025-08-21 20:04:02,970 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:04:02,971 - INFO - Retrying request to /v1/messages in 0.994263 seconds
+2025-08-21 20:04:04,621 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:04:04,625 - ERROR - Error translating page 3: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': None}
+2025-08-21 20:04:04,625 - INFO - Progress: 4.7% (2/43)
+2025-08-21 20:04:05,630 - INFO - Processing page 3/43 (PDF page 4)
+2025-08-21 20:04:05,631 - INFO - Translating page 4 (456 characters)

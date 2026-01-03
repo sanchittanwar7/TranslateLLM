@@ -1,0 +1,4 @@
+PyPDF2==3.0.1
+anthropic>=0.25.0
+pathlib
+tenacity>=8.0.0

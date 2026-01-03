@@ -1,0 +1,98 @@
+2025-08-21 20:42:28,124 - INFO - Starting PDF translation: Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final.pdf
+2025-08-21 20:42:28,124 - INFO - Page range: 51 to 60
+2025-08-21 20:42:28,124 - INFO - Extracting text from PDF: Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final.pdf
+2025-08-21 20:42:28,124 - INFO - Pages 51 to 60
+2025-08-21 20:42:28,171 - INFO - PDF has 242 pages total
+2025-08-21 20:42:28,179 - INFO - Extracted text from page 51 (1616 characters)
+2025-08-21 20:42:28,186 - INFO - Extracted text from page 52 (706 characters)
+2025-08-21 20:42:28,193 - INFO - Extracted text from page 53 (1308 characters)
+2025-08-21 20:42:28,199 - INFO - Extracted text from page 54 (1454 characters)
+2025-08-21 20:42:28,202 - INFO - Extracted text from page 55 (473 characters)
+2025-08-21 20:42:28,208 - INFO - Extracted text from page 56 (1562 characters)
+2025-08-21 20:42:28,213 - INFO - Extracted text from page 57 (1384 characters)
+2025-08-21 20:42:28,219 - INFO - Extracted text from page 58 (1528 characters)
+2025-08-21 20:42:28,224 - INFO - Extracted text from page 59 (1521 characters)
+2025-08-21 20:42:28,230 - INFO - Extracted text from page 60 (1506 characters)
+2025-08-21 20:42:28,230 - INFO - Successfully extracted text from 10 pages
+2025-08-21 20:42:28,230 - INFO - Processing page 1/10 (PDF page 51)
+2025-08-21 20:42:28,230 - INFO - Translating page 51 (1616 characters) - Attempt 1
+2025-08-21 20:42:28,230 - INFO - Making API call for page 51
+2025-08-21 20:42:50,500 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-21 20:42:50,520 - INFO - Successfully translated page 51 (1695 characters)
+2025-08-21 20:42:50,520 - INFO - Progress: 10.0% (1/10)
+2025-08-21 20:42:50,520 - INFO - Waiting 11.0 seconds before next request...
+2025-08-21 20:43:01,565 - INFO - Processing page 2/10 (PDF page 52)
+2025-08-21 20:43:01,566 - INFO - Translating page 52 (706 characters) - Attempt 1
+2025-08-21 20:43:01,567 - INFO - Making API call for page 52
+2025-08-21 20:43:11,084 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-21 20:43:11,087 - INFO - Successfully translated page 52 (683 characters)
+2025-08-21 20:43:11,088 - INFO - Progress: 20.0% (2/10)
+2025-08-21 20:43:11,088 - INFO - Waiting 10.9 seconds before next request...
+2025-08-21 20:43:22,034 - INFO - Processing page 3/10 (PDF page 53)
+2025-08-21 20:43:22,035 - INFO - Translating page 53 (1307 characters) - Attempt 1
+2025-08-21 20:43:22,035 - INFO - Making API call for page 53
+2025-08-21 20:43:24,241 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:43:24,242 - INFO - Retrying request to /v1/messages in 0.484212 seconds
+2025-08-21 20:43:39,144 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-21 20:43:39,147 - INFO - Successfully translated page 53 (1395 characters)
+2025-08-21 20:43:39,147 - INFO - Progress: 30.0% (3/10)
+2025-08-21 20:43:39,147 - INFO - Waiting 11.5 seconds before next request...
+2025-08-21 20:43:50,657 - INFO - Processing page 4/10 (PDF page 54)
+2025-08-21 20:43:50,658 - INFO - Translating page 54 (1454 characters) - Attempt 1
+2025-08-21 20:43:50,658 - INFO - Making API call for page 54
+2025-08-21 20:44:07,550 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-21 20:44:07,554 - INFO - Successfully translated page 54 (1543 characters)
+2025-08-21 20:44:07,554 - INFO - Progress: 40.0% (4/10)
+2025-08-21 20:44:07,554 - INFO - Waiting 10.9 seconds before next request...
+2025-08-21 20:44:18,447 - INFO - Processing page 5/10 (PDF page 55)
+2025-08-21 20:44:18,448 - INFO - Translating page 55 (472 characters) - Attempt 1
+2025-08-21 20:44:18,449 - INFO - Making API call for page 55
+2025-08-21 20:44:25,938 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-21 20:44:25,940 - INFO - Successfully translated page 55 (448 characters)
+2025-08-21 20:44:25,940 - INFO - Progress: 50.0% (5/10)
+2025-08-21 20:44:25,940 - INFO - Waiting 11.8 seconds before next request...
+2025-08-21 20:44:37,738 - INFO - Processing page 6/10 (PDF page 56)
+2025-08-21 20:44:37,739 - INFO - Translating page 56 (1562 characters) - Attempt 1
+2025-08-21 20:44:37,741 - INFO - Making API call for page 56
+2025-08-21 20:44:55,007 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-21 20:44:55,011 - INFO - Successfully translated page 56 (1581 characters)
+2025-08-21 20:44:55,011 - INFO - Progress: 60.0% (6/10)
+2025-08-21 20:44:55,011 - INFO - Waiting 10.0 seconds before next request...
+2025-08-21 20:45:05,037 - INFO - Processing page 7/10 (PDF page 57)
+2025-08-21 20:45:05,038 - INFO - Translating page 57 (1383 characters) - Attempt 1
+2025-08-21 20:45:05,038 - INFO - Making API call for page 57
+2025-08-21 20:45:23,040 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-21 20:45:23,049 - INFO - Successfully translated page 57 (1378 characters)
+2025-08-21 20:45:23,050 - INFO - Progress: 70.0% (7/10)
+2025-08-21 20:45:23,050 - INFO - Waiting 11.2 seconds before next request...
+2025-08-21 20:45:34,270 - INFO - Processing page 8/10 (PDF page 58)
+2025-08-21 20:45:34,271 - INFO - Translating page 58 (1526 characters) - Attempt 1
+2025-08-21 20:45:34,271 - INFO - Making API call for page 58
+2025-08-21 20:45:36,596 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:45:36,597 - INFO - Retrying request to /v1/messages in 0.402790 seconds
+2025-08-21 20:45:51,797 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-21 20:45:51,803 - INFO - Successfully translated page 58 (1549 characters)
+2025-08-21 20:45:51,803 - INFO - Progress: 80.0% (8/10)
+2025-08-21 20:45:51,803 - INFO - Waiting 11.1 seconds before next request...
+2025-08-21 20:46:02,922 - INFO - Processing page 9/10 (PDF page 59)
+2025-08-21 20:46:02,923 - INFO - Translating page 59 (1520 characters) - Attempt 1
+2025-08-21 20:46:02,923 - INFO - Making API call for page 59
+2025-08-21 20:46:17,383 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-21 20:46:17,398 - INFO - Successfully translated page 59 (1426 characters)
+2025-08-21 20:46:17,398 - INFO - Progress: 90.0% (9/10)
+2025-08-21 20:46:17,398 - INFO - Waiting 11.2 seconds before next request...
+2025-08-21 20:46:28,595 - INFO - Processing page 10/10 (PDF page 60)
+2025-08-21 20:46:28,595 - INFO - Translating page 60 (1505 characters) - Attempt 1
+2025-08-21 20:46:28,596 - INFO - Making API call for page 60
+2025-08-21 20:46:43,670 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-08-21 20:46:43,674 - INFO - Successfully translated page 60 (1446 characters)
+2025-08-21 20:46:43,675 - INFO - Progress: 100.0% (10/10)
+2025-08-21 20:46:43,675 - INFO - Saving translations to: book_translation/Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final_hindi_20250821_204643.md
+2025-08-21 20:46:43,676 - INFO - Successfully saved translation to: book_translation/Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final_hindi_20250821_204643.md
+2025-08-21 20:46:43,676 - INFO - ============================================================
+2025-08-21 20:46:43,677 - INFO - TRANSLATION COMPLETED SUCCESSFULLY
+2025-08-21 20:46:43,677 - INFO - Total pages translated: 10
+2025-08-21 20:46:43,677 - INFO - Total time taken: 0:04:15.552608
+2025-08-21 20:46:43,677 - INFO - Output file: book_translation/Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final_hindi_20250821_204643.md
+2025-08-21 20:46:43,677 - INFO - Raw translations log: book_translation/raw_translations_20250821_204228.log
+2025-08-21 20:46:43,677 - INFO - ============================================================

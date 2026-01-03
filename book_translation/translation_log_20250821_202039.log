@@ -1,0 +1,22 @@
+2025-08-21 20:20:39,365 - INFO - Starting PDF translation: Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final.pdf
+2025-08-21 20:20:39,365 - INFO - Page range: 1 to 10
+2025-08-21 20:20:39,365 - INFO - Extracting text from PDF: Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final.pdf
+2025-08-21 20:20:39,365 - INFO - Pages 1 to 10
+2025-08-21 20:20:39,414 - INFO - PDF has 242 pages total
+2025-08-21 20:20:39,418 - INFO - Extracted text from page 1 (30 characters)
+2025-08-21 20:20:39,418 - WARNING - Page 2 appears to be empty or contains only images
+2025-08-21 20:20:39,438 - INFO - Extracted text from page 3 (1456 characters)
+2025-08-21 20:20:39,446 - INFO - Extracted text from page 4 (456 characters)
+2025-08-21 20:20:39,447 - INFO - Extracted text from page 5 (86 characters)
+2025-08-21 20:20:39,451 - INFO - Extracted text from page 6 (734 characters)
+2025-08-21 20:20:39,455 - INFO - Extracted text from page 7 (842 characters)
+2025-08-21 20:20:39,455 - WARNING - Page 8 appears to be empty or contains only images
+2025-08-21 20:20:39,460 - INFO - Extracted text from page 9 (836 characters)
+2025-08-21 20:20:39,465 - INFO - Extracted text from page 10 (934 characters)
+2025-08-21 20:20:39,465 - INFO - Successfully extracted text from 8 pages
+2025-08-21 20:20:39,465 - INFO - Processing page 1/8 (PDF page 1)
+2025-08-21 20:20:39,465 - INFO - Translating page 1 (30 characters) - Attempt 1
+2025-08-21 20:20:39,465 - INFO - Making API call for page 1
+2025-08-21 20:20:41,616 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 404 Not Found"
+2025-08-21 20:20:45,624 - INFO - Making API call for page 1
+2025-08-21 20:20:47,255 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 404 Not Found"

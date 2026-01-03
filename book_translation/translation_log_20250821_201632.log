@@ -1,0 +1,52 @@
+2025-08-21 20:16:32,007 - INFO - Starting PDF translation: Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final.pdf
+2025-08-21 20:16:32,007 - INFO - Page range: 1 to 20
+2025-08-21 20:16:32,007 - INFO - Extracting text from PDF: Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final.pdf
+2025-08-21 20:16:32,007 - INFO - Pages 1 to 20
+2025-08-21 20:16:32,055 - INFO - PDF has 242 pages total
+2025-08-21 20:16:32,061 - INFO - Extracted text from page 1 (30 characters)
+2025-08-21 20:16:32,061 - WARNING - Page 2 appears to be empty or contains only images
+2025-08-21 20:16:32,081 - INFO - Extracted text from page 3 (1456 characters)
+2025-08-21 20:16:32,089 - INFO - Extracted text from page 4 (456 characters)
+2025-08-21 20:16:32,090 - INFO - Extracted text from page 5 (86 characters)
+2025-08-21 20:16:32,094 - INFO - Extracted text from page 6 (734 characters)
+2025-08-21 20:16:32,099 - INFO - Extracted text from page 7 (842 characters)
+2025-08-21 20:16:32,099 - WARNING - Page 8 appears to be empty or contains only images
+2025-08-21 20:16:32,104 - INFO - Extracted text from page 9 (836 characters)
+2025-08-21 20:16:32,108 - INFO - Extracted text from page 10 (934 characters)
+2025-08-21 20:16:32,113 - INFO - Extracted text from page 11 (985 characters)
+2025-08-21 20:16:32,113 - WARNING - Page 12 appears to be empty or contains only images
+2025-08-21 20:16:32,118 - INFO - Extracted text from page 13 (1010 characters)
+2025-08-21 20:16:32,124 - INFO - Extracted text from page 14 (1471 characters)
+2025-08-21 20:16:32,127 - INFO - Extracted text from page 15 (831 characters)
+2025-08-21 20:16:32,128 - WARNING - Page 16 appears to be empty or contains only images
+2025-08-21 20:16:32,133 - INFO - Extracted text from page 17 (1096 characters)
+2025-08-21 20:16:32,138 - INFO - Extracted text from page 18 (1498 characters)
+2025-08-21 20:16:32,143 - INFO - Extracted text from page 19 (1087 characters)
+2025-08-21 20:16:32,143 - WARNING - Page 20 appears to be empty or contains only images
+2025-08-21 20:16:32,143 - INFO - Successfully extracted text from 15 pages
+2025-08-21 20:16:32,143 - INFO - Processing page 1/15 (PDF page 1)
+2025-08-21 20:16:32,143 - INFO - Translating page 1 (30 characters) - Attempt 1
+2025-08-21 20:16:32,143 - INFO - Making API call for page 1
+2025-08-21 20:16:34,314 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:16:34,316 - INFO - Retrying request to /v1/messages in 0.421057 seconds
+2025-08-21 20:16:35,539 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:16:35,541 - INFO - Retrying request to /v1/messages in 0.827317 seconds
+2025-08-21 20:16:41,291 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:16:45,298 - INFO - Making API call for page 1
+2025-08-21 20:16:47,214 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:16:47,215 - INFO - Retrying request to /v1/messages in 0.429996 seconds
+2025-08-21 20:16:48,645 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:16:48,647 - INFO - Retrying request to /v1/messages in 0.882163 seconds
+2025-08-21 20:16:50,181 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:16:54,188 - INFO - Making API call for page 1
+2025-08-21 20:16:56,058 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:16:56,059 - INFO - Retrying request to /v1/messages in 0.376549 seconds
+2025-08-21 20:16:57,143 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:16:57,144 - INFO - Retrying request to /v1/messages in 0.914735 seconds
+2025-08-21 20:16:58,683 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:17:02,687 - INFO - Making API call for page 1
+2025-08-21 20:17:05,111 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:17:05,113 - INFO - Retrying request to /v1/messages in 0.434837 seconds
+2025-08-21 20:17:20,391 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-08-21 20:17:20,393 - INFO - Retrying request to /v1/messages in 0.835902 seconds
+2025-08-21 20:17:23,472 - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
